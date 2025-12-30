@@ -1,0 +1,65 @@
+ <h1>Reactive Form</h1>
+  <form class="react_form" [formGroup]="UserForm" (ngSubmit)="onSubmit()">
+ <div>
+    <label class="rad" for="name">Name:</label>
+ <input id="name" type="text" formControlName="name">
+    <div *ngIf="UserForm.get('name')!.invalid && UserForm.get('name')!.touched">
+        Name is required and must be at least 3 characters long.
+    </div>
+    <br>
+    <br>
+    <label class="rad" for="email">Email:</label> 
+    <input type="email" id="email" formControlName="email">   
+    <div *ngIf="UserForm.get('email')!.invalid && UserForm.get('email')!.touched">    
+        email is required and must be at least 6 characters
+    </div>
+    <br>
+    <br>
+    <label class="rad " for="age">Age:</label>
+    <input  type="age" formControlName="age">
+    <div *ngIf="UserForm.get('age')!.invalid && UserForm.get('age')!.touched">
+        age is required 
+    </div>
+    <br>
+    <br>
+    <label class="rad" for="Address">Address:</label> 
+    <input type="address" formControlName="address">
+    <div *ngIf="UserForm.get('address')!.invalid && UserForm.get('address')!.touched">
+        address is required!
+    </div>
+    <br>
+    <br>
+     <label class="rad" for="country">Country</label>
+    <input type="address" formControlName="country">
+    <div *ngIf="UserForm.get('address')!.invalid && UserForm.get('address')!.touched">
+        Country is required!
+    </div>
+
+    <br>
+    <br>
+    <label for="father name" class="rad">father:</label>
+    <input type="text" formControlName="fathername">
+    <div *ngIf="UserForm.get('fathername')!.invalid && UserForm.get('fathername')!.touched">
+        Father's name is required!
+    </div>
+
+    <br><br>
+
+    <label for="mother's name" class="rad">mother:</label>
+ <input type="text" formControlName="mothername" >
+ <div *ngIf="UserForm.get('mothername')!.invalid && UserForm.get('mothername')!.touched">
+    Mother's name is required
+</div>
+
+ </div>
+<br>
+<br>
+<br>
+ <button class="btnn" type="submit">Submit</button>
+ </form>
+
+
+
+
+
+ 

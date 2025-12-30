@@ -1,0 +1,32 @@
+<div class="login-page">
+    <h1> Login Page</h1>
+     <br>
+      <form class="login" [formGroup]="LoginPage" (ngSubmit)="onSubmit()">
+      <div>
+        <label for="name" class="yellow">Name</label>
+        <input type="text"  formControlName="name">
+        <div *ngIf="LoginPage.get('name')!.invalid && LoginPage.get('name')!.touched"> Your name is required </div>
+     <br>
+     <br> 
+     <label for="email" class="yellow" >Email</label>
+     <input type="email"  formControlName="email">
+     <div *ngIf="LoginPage.get('email')!.invalid && LoginPage.get('email') !.touched">
+        Your emial is required !
+     </div> 
+     <br>
+     <br>
+     <label for="password" class="yellow">Password </label>
+     <input type="password"  formControlName="password">
+     <div *ngIf="LoginPage.get('password')!.invalid && LoginPage.get('password')!.touched">Your Password is Required!</div>
+     </div>
+     <br>
+     <button type="submit">Submit</button>
+     <p>don't have an account? <a href="/signup">signup</a></p>
+    </form>
+     </div>
+
+
+
+
+
+     

@@ -1,0 +1,43 @@
+
+<div class="signUppage">
+    <h1> signUp </h1>
+     <br> <br>
+     <form class="red" [formGroup]="SignUp" (ngSubmit)="onSubmit()">
+
+        <label for="name" >Your Name</label>
+        <input type="text" formControlName="name">
+        <div *ngIf="SignUp.get('name')!.invalid  && SignUp.get('age')!.touched">Name is Required </div>
+   <br>
+        <br>
+        <label for="emial">Your Email</label>
+        <input type="email" formControlName="email">
+        <div *ngIf="SignUp.get('email')!.invalid  && SignUp.get('age')!.touched">email is Required </div>
+        
+        <br><br>
+
+        <label for="age">Your Age</label>
+        <input type="age" formControlName="age">
+        <div *ngIf="SignUp.get('age')!.invalid && SignUp.get('age')!.touched">age is Required </div>
+          
+        <br>
+         <br>
+        <label for="city">Your City</label>
+        <input type="text" formControlName="city">
+        <div *ngIf="SignUp.get('city')!.invalid  && SignUp.get('city')!.touched">city is Required </div>
+        <br> <br>
+        <label for="country">Your Country</label>
+        <input type="text" formControlName="Country">
+        <div *ngIf="SignUp.get('Country')!.invalid  && SignUp.get('Country')!.touched">country is Required </div>    
+     <br>
+     <br>
+         <label for="password">Your Email</label>
+        <input type="password" formControlName="password">
+         <div *ngIf="SignUp.get('password')!.invalid  && SignUp.get('age')!.touched">password is Required </div>
+     <br>
+     <br>
+   <button class="btnn" type="submit">Submit</button>
+   <br>
+   <br>
+        <p>have an account? <a [routerLink]="['/login']">login</a></p>
+    </form>
+</div>

@@ -1,0 +1,38 @@
+<!--template Drive form-->
+
+<h2>Template Driven Form</h2>
+<form #myForm="ngForm" (ngSubmit)="onSubmit(myForm)">
+
+  <!--Name-->
+
+  <label >Name</label> 
+  <input type="text" name="name" ngModel required>
+  <br>
+
+  <!--Email-->
+  <label>Email</label>
+  <input type="email" name="email" ngModel required>
+  <br>
+
+  <!--Password-->
+  <label >Password</label>
+  <input type="password" name="password" ngModel required>
+
+   <br>
+  <!--Address-->
+  <label>Address</label>
+  <input type="text" name="Address" ngModel required> 
+   
+  <br>
+  <!--Phone Number-->
+  <label>Phone Number</label>
+  <input type="text"  name="Phone" ngModel required>
+
+    <br>
+  <button type="submit">Submit </button>
+ </form>
+
+ <br>
+
+ <h3>Form Value:</h3>
+ <pre>{{ myForm.value | json }}</pre>

@@ -1,0 +1,12 @@
+<h1 class="">practice on Form Array</h1>
+<form [formGroup]="myForms">
+
+    <div formArrayName="names">
+
+        <div *ngFor="let n of names.controls; let i = index" >
+            <input [formControlName]="i" type="text"  placeholder="enter your name" >
+        </div>
+    </div>
+
+<button class="btnn" type="button" (click)="addName()">Add Name</button>
+</form>

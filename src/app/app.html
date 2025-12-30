@@ -1,0 +1,39 @@
+
+<nav>
+     <div class="logo">Sayed Kesa Zehra Zaidi</div>
+        <ul>
+           
+            <li><a routerLink="/signup">Signup</a></li>
+            <li><a routerLink="/login">login</a></li>
+            <li><a routerLink="/reactive-form">Reactive form</a></li>
+            <li><a routerLink="/form">Template Diven form</a></li>
+            <li><a routerLink="/event">event</a></li>
+           
+            <br><br>
+            <button (click)="showMessage()">Click me please!</button>
+                   <br>
+                   <br>
+           <div> <input (input)="updateName($event)"> </div> 
+    </ul>
+    </nav>
+ <h2>This is for my practice session</h2>
+
+<p>{{ message }}</p>
+<pre>your name: {{name}}</pre>
+
+<hr>
+
+<router-outlet></router-outlet>
+<app-formarray></app-formarray>
+
+<br><br><br>
+<app-password></app-password>
+
+
+<br>
+<app-event></app-event>
+
+ 
+
+
+

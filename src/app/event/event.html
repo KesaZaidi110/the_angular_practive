@@ -1,0 +1,13 @@
+
+<h1>Reactive Form</h1>
+
+<form  class="login" [formGroup]="Loginpages" (ngSubmit)="onSubmit()">
+
+    <label for="Name" >Name:</label>
+    <input type="text" class="yellow" formControlName="name">
+    <div *ngIf="Loginpages.get('name')!.invalid ">Your Name is required </div>
+
+    <br>
+
+    <button type="submit">Submit</button>
+</form>
